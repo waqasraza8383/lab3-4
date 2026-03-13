@@ -1,0 +1,64 @@
+
+
+
+/* element selector */
+/* id selector */
+
+#para{
+    color: aqua;
+
+}
+/* container selector */
+.container{
+    color: orange;
+}
+/* element selector */
+h1{
+    color: aqua;
+}
+
+
+/* Attribute selector */
+input[type="text"]{
+    
+border-radius: 10%;
+
+}
+
+a[target="_blank"]{
+color: red;
+}
+
+
+/* 3. COMBINATORS */
+
+div a{
+    background-color: orange;
+}
+
+ul > li{
+    color: purple;
+}
+
+h2 + p{
+    font-style: italic;
+}
+
+
+
+/* 4. PSEUDO CLASSES */
+.btn1{
+    background-color: blue;
+}
+.btn1:hover{
+    background-color: white;
+}
+
+/* focus */
+input:focus{
+    background-color: lightblue;
+}
+
+li:nth-child(2){
+    background-color: lightpink;
+}

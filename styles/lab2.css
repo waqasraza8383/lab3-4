@@ -1,0 +1,116 @@
+/* Global Styles */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+
+/* Navigation Menu */
+
+nav{
+background:#333;
+padding:10px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+margin:0;
+padding:0;
+}
+
+nav li{
+margin:0 15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#3498db;
+}
+
+
+/* Hero Section */
+
+.hero{
+text-align:center;
+padding:40px;
+background:#3498db;
+color:white;
+}
+
+.hero img{
+width:150px;
+border-radius:50%;
+border:4px solid white;
+}
+
+
+/* Section Styling */
+
+section{
+padding:40px;
+text-align:center;
+}
+
+
+/* Project Cards */
+
+.projects{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:white;
+width:300px;
+padding:15px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.project-card img{
+width:100%;
+border-radius:5px;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+
+/* Contact Section */
+
+.contact{
+background:#333;
+color:white;
+}
+
+
+/* Responsive Design */
+
+@media (max-width:768px){
+
+nav ul{
+flex-direction:column;
+text-align:center;
+}
+
+.projects{
+flex-direction:column;
+align-items:center;
+}
+
+}

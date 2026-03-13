@@ -1,0 +1,28 @@
+h1{
+    color:yellow;
+}
+/* universel selector */
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+/* Element selector */
+h1{
+background: yellow;
+}
+/* id Selector */
+#para{
+    color: orange;
+}
+/* class selector */
+
+.container{
+ background-color: orange;
+ width: 200px;
+ height: 200px;
+
+}
